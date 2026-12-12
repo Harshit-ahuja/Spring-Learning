@@ -10,7 +10,7 @@ public class AppConfig {
     @Bean
     @Scope("prototype")
     public PaymentService paymentService() {
-        //  more logic
+        //  more logic (if required)
         return new PaymentService();
     }
 }

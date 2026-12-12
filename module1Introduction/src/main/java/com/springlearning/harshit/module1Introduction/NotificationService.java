@@ -6,6 +6,6 @@ import org.springframework.stereotype.Component;
 @Component
 public interface NotificationService {
 
-    // Public and abstract by default
+    // Public and abstract by default. If you want it to have a body, use the keyword 'default' along with the method signature
     void notify(String message);
 }
