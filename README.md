@@ -1,16 +1,16 @@
 # Spring Introduction (Module - 1)
 
-![alt text](Assets/image-6.png)
+![alt text](Assets/Image-6.png)
 
-![alt text](Assets/image-7.png)
+![alt text](Assets/Image-7.png)
 
-![alt text](Assets/image-8.png)
+![alt text](Assets/Image-8.png)
 
-![alt text](Assets/image-9.png)
+![alt text](Assets/Image-9.png)
 
-![alt text](Assets/image-10.png)
+![alt text](Assets/Image-10.png)
 
-![alt text](Assets/image-11.png)
+![alt text](Assets/Image-11.png)
 
 
 # Spring MVC (Module - 2)
