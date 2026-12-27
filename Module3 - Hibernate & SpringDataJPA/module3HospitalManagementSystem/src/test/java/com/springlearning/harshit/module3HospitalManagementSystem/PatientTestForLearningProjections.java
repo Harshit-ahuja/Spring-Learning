@@ -5,7 +5,6 @@ import com.springlearning.harshit.module3HospitalManagementSystem.dto.CPatientIn
 import com.springlearning.harshit.module3HospitalManagementSystem.dto.IPatientInfo;
 import com.springlearning.harshit.module3HospitalManagementSystem.dto.RPatientInfo;
 import com.springlearning.harshit.module3HospitalManagementSystem.entity.Patient;
-import com.springlearning.harshit.module3HospitalManagementSystem.entity.type.BloodGroupType;
 import com.springlearning.harshit.module3HospitalManagementSystem.repository.PatientRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -13,8 +12,11 @@ import org.springframework.boot.test.context.SpringBootTest;
 
 import java.util.List;
 
+/*
+  Test Class for Learning Spring Data JPA Projections
+ */
 @SpringBootTest
-public class PatientTest {
+public class PatientTestForLearningProjections {
 
     @Autowired
     private PatientRepository patientRepository;
