@@ -9,6 +9,8 @@ import org.hibernate.annotations.CreationTimestamp;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
 
 @Entity
 @ToString
@@ -31,8 +33,13 @@ public class Patient {
     @Enumerated(EnumType.STRING)
     private BloodGroupType bloodGroup;
 
-
-    // @CreationTimestamp makes Hibernate fill this field with the current time when the entity is first saved.
     @CreationTimestamp
     private LocalDateTime createdAt;
+
+    @OneToOne
+    @JoinColumn(name = "insurance_ref")
+    private Insurance insurance;
+
+    @OneToMany(mappedBy = "patient")  // Inverse Side
+    private List<Appointment> appointments = new ArrayList<>();
 }
